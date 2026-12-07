@@ -186,6 +186,59 @@ Cree una carpeta `media/<CÓDIGO>/` y coloque ahí fotos, planos (PDF, DWG, DXF�
 
 - `S14-A01` — 2026-10-26 — Rectificación de planos AutoCAD.
 - `S14-A02` — 2026-10-27 — Verificación en sitio de la ubicación exacta de la unión entre la tubería de vapor para equipos auxiliares actual y la tubería de salida de la nueva turbina.
-- `S14-A03` — 2026-10-27 — Inspección en sitio de una parte escencial de la caldera y evaluación visual de uno de sus intercambiadores de calor.
+- `S14-A03` — 2026-10-27 — Inspección en sitio de una parte esencial de la caldera y evaluación visual de uno de sus intercambiadores de calor.
 - `S14-A04` — 2026-10-27 — Conversión de archivo PDF a DXF a DWG.
 - `S14-A05` — 2026-10-28 — Organizar archivos de órdenes de trabajo.
+- `S14-A06` — 2026-10-29 — Inspección al interno de la caldera. Extensa explicación en sitio sobre el funcionamiento y mantenimiento de una parte esencial de la caldera.
+- `S14-A07` — 2026-10-30 — Investigación sobre sellos de vapor y eyector del condensador.
+
+## Semana 15 (2026-11-02 a 2026-11-06)
+
+- `S15-A01` — 2026-11-02 — Investigación bibliográfica y el sitio sobre el funcionamiento y propósito de un "gland sealing".
+- `S15-A02` — 2026-11-02 — Observar el cambio de grafito en rodamientos del eje del stocker.
+- `S15-A03` — 2026-11-03 — Ver y documentar cambio de tablillas de la oruga del stocker.
+- `S15-A04` — 2026-11-03 — Ver y documentar el enderezado de tablillas
+- `S15-A05` — 2026-11-04 — Recorrer la checklist para la zona del stocker.
+- `S15-A06` — 2026-11-04 — Observar cambio de empaque del extractor de gases del tanque de aceite para lubricación y control de la turbina.
+- `S15-A07` — 2026-11-04 — Observar y documentar el relleno con soldadura de una válvula domo.
+- `S15-A08` — 2026-11-05 — Recorrido por la planta repasando los ciclos de fluidos principales.
+- `S15-A09` — 2026-11-06 — Inicia construcción de motor de cálculo para pérdidas de la caldera.
+- `S15-A10` — 2026-11-06 — Creación de repositorio GitHub, activación de servicios GCS, set de permisos a Git.
+
+## Semana 16 (2026-11-09 a 2026-11-13)
+
+- `S16-A01` — 2026-11-09 — Observar y aprender el comportamiento del carbón a través de las escotillas de la caldera.
+- `S16-A02` — 2026-11-09 — Investigación bibliográfica y en el sitio sobre la llama turbulenta.
+- `S16-A03` — 2026-11-09 — Investigación sobre estrategias de operación para la alimentación de vapor.
+- `S16-A04` — 2026-11-10 — Finalización de bitácoras de práctica.
+- `S16-A05` — 2026-11-10 — Inicio de construcción de instancia SQL en GCS.
+- `S16-A06` — 2026-11-11 — Observar reparación de la cadena del stocker.
+- `S16-A07` — 2026-11-12 — Finalización de informes mensuales de práctica.
+- `S16-A08` — 2026-11-13 — Ilustración para proyecto de base metálica para condensadoras de aire acondicionado.
+- `S16-A09` — 2026-11-13 — Observar y consultar en sitio sobre el funcionamiento de una celda de carga para el stocker.
+
+## Semana 17 (2026-11-16 a 2026-11-20)
+
+- `S17-A01` — 2026-11-16 — Observar el desmontaje y la reparación de una chumacera de un spreader.
+- `S17-A02` — 2026-11-17 — Observar reparación de tubería para ceniza seca.
+- `S17-A03` — 2026-11-17 — Continuar con la programación del software de cálculo de desempeño de la caldera.
+- `S17-A04` — 2026-11-18 — Preparar y ordenar documentos, pruebas y evidencias para la visita oficial del coordinador de la carrera.
+- `S17-A05` — 2026-11-19 — Finalización de página web con las actividades realizadas en la practica profesional.
+- `S17-A06` — 2026-11-19 — Adecuación de plano AutoCAD para enviarlo al proveedor de la turbina de 1.5 MW
+- `S17-A07` — 2026-11-20 — Visita del coordinador de la carrera al lugar de la práctica profesional.
+
+## Semana 18 (2026-11-23 a 2026-11-27)
+
+- `S18-A01` — 2026-11-23 — Recorrido por la planta observando el avance de los proyectos de mejora en distintos departamentos de la planta.
+- `S18-A02` — 2026-11-23 — Observar la construcción de techo del ESP.
+- `S18-A03` — 2026-11-23 — Observar la construcción de taller de soldadura.
+- `S18-A04` — 2026-11-24 — Recorrido por la planta observando el avance de los proyectos de mejora en distintos departamentos de la planta.
+- `S18-A05` — 2026-11-25 — Preparar estado actual del proyecto de inventario de rodamientos.
+- `S18-A06` — 2026-11-26 — Preparar estado actual del proyecto del software de cálculo de desempeño de la caldera.
+
+## Semana 19 (2026-11-30 a 2026-11-30)
+
+- `S19-A01` — 2026-11-30 — Recibir carta documento de finalización de práctica.
+- `S19-A02` — 2026-11-30 — Entrega del inventario de rodamientos en el estado actual.
+- `S19-A03` — 2026-11-30 — Entrega del software de cálculo del desempeño de la caldera en el estado actual.
+- `S19-A04` — 2026-11-30 — Presentación de software para cálculo de tuberías de vapor por normativa ASME B31.1

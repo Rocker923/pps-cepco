@@ -126,7 +126,16 @@
       "<div><dt>Actividades</dt><dd>" + todas.length + "</dd></div>" +
       '<div class="ancho"><dt>Horas acumuladas</dt><dd>' + horas + " / " + meta + " h · " + pct + ' %</dd>' +
       '<div class="barra-horas" role="progressbar" aria-valuemin="0" aria-valuemax="' + meta + '" aria-valuenow="' + horas +
-      '" aria-label="Horas acumuladas"><span style="width:' + pct + '%"></span></div></div>';
+      '" aria-label="Horas acumuladas"><span style="width:' + pct + '%"></span></div></div>' +
+      '<div class="ancho"><dt>Estado</dt><dd>' + (pct >= 100 ? "Completada · 100 %" : "En curso · " + pct + " %") + "</dd></div>";
+    if (pct >= 100) {
+      var fin = fecha(ult.fin);
+      var c = $("completada");
+      c.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>' +
+        "<span><b>Se ha alcanzado el 100 % de la práctica profesional</b> · " + horas + " de " + meta + " horas, finalizada el " +
+        fin.getUTCDate() + " de " + MESES[fin.getUTCMonth()] + " de " + fin.getUTCFullYear() + "</span>";
+      c.hidden = false;
+    }
     if (DATOS.generado) {
       var g = new Date(DATOS.generado);
       if (!isNaN(g)) $("actualizado").textContent = "Actualizado el " + g.getDate() + " de " + MESES[g.getMonth()] + " de " + g.getFullYear();

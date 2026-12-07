@@ -71,6 +71,25 @@ button { font: inherit; color: inherit; }
 /* ---------- Encabezado tipo cajetín ---------- */
 .cabecera { background: var(--navy); color: var(--navy-fg); }
 .cabecera .wrap { padding-block: 28px 24px; display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+.sellos { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+.sellos img { width: auto; height: 76px; flex: none; }
+.sellos .sello-ime { height: 72px; }
+.sellos-div { width: 1px; align-self: stretch; background: rgba(255, 255, 255, .3); }
+.sellos-txt { margin: 0 0 0 4px; display: grid; gap: 2px; font-size: 13px; line-height: 1.35; color: var(--navy-muted); }
+.sellos-txt strong { font-size: 14px; font-weight: 600; color: var(--navy-fg); }
+@media (max-width: 560px) {
+  .sellos { flex-wrap: wrap; gap: 12px; }
+  .sellos img { height: 60px; } .sellos .sello-ime { height: 56px; }
+  .sellos-txt { flex-basis: 100%; margin: 0; }
+}
+.completada {
+  display: inline-flex; align-items: center; gap: 10px; margin: 18px 0 0; padding: 8px 14px 8px 10px;
+  border: 1px solid var(--gold); border-radius: var(--radius); background: rgba(224, 165, 38, .12);
+  font-size: 15px; color: var(--navy-fg);
+}
+.completada[hidden] { display: none; }
+.completada svg { width: 22px; height: 22px; flex: none; color: var(--gold); }
+.completada b { color: var(--gold); font-weight: 600; }
 .marca { display: flex; align-items: center; gap: 10px; font: 600 12px/1 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
 .marca::before { content: ""; width: 22px; height: 3px; background: var(--gold); }
 h1 {

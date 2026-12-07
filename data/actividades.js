@@ -1,6 +1,6 @@
 /* Archivo generado por tools/generar_datos.py — no editar a mano. */
 window.PPS_DATOS = {
- "generado": "2026-10-29T16:59:32",
+ "generado": "2026-12-07T10:20:34",
  "horasMeta": 800,
  "areas": [
   {
@@ -90,7 +90,7 @@ window.PPS_DATOS = {
      "id": "S01-A06",
      "semana": 1,
      "n": 6,
-     "titulo": "Conversasión ténica con el ing jefe de mantenimiento mecánico. Reconocimiento de equipo de alineamiento laser.",
+     "titulo": "Conversasión ténica con el ing Osman Alcerro, jefe de mantenimiento mecánico. Reconocimiento de equipo de alineamiento laser.",
      "fecha": "2026-07-22",
      "observacion": "",
      "desglose": "Conversación técnica sobre eficiencia de consumo de carbón, composición química del carbón y reconocimiento de equipo de alineación por láser. Reconocimiento de equipo para termografía, ultrasonido de espesores.",
@@ -689,7 +689,7 @@ window.PPS_DATOS = {
      "titulo": "Levantamiento y comprobación de dimensiones del lugar de la visualización.",
      "fecha": "2026-08-21",
      "observacion": "Medición lineal con instrumento láser.",
-     "desglose": "Levantamiento y comprobación de dimensiones del lugar de la visualización. Ir al lugar de la planta donde se piensa construir la nueva sala de máquinas y tomar con un medidor láser las dimensiones del espacio disponible.",
+     "desglose": "",
      "area": "turbina"
     }
    ]
@@ -1560,7 +1560,7 @@ window.PPS_DATOS = {
      "titulo": "Rectificación de planos AutoCAD.",
      "fecha": "2026-10-26",
      "observacion": "",
-     "desglose": "",
+     "desglose": "Rectificación de planos AutoCAD.",
      "area": "turbina"
     },
     {
@@ -1570,17 +1570,17 @@ window.PPS_DATOS = {
      "titulo": "Verificación en sitio de la ubicación exacta de la unión entre la tubería de vapor para equipos auxiliares actual y la tubería de salida de la nueva turbina.",
      "fecha": "2026-10-27",
      "observacion": "",
-     "desglose": "",
+     "desglose": "Verificación en sitio de la ubicación exacta de la unión entre la tubería de vapor para equipos auxiliares actual y la tubería de salida de la nueva turbina.",
      "area": "turbina"
     },
     {
      "id": "S14-A03",
      "semana": 14,
      "n": 3,
-     "titulo": "Inspección en sitio de una parte escencial de la caldera y evaluación visual de uno de sus intercambiadores de calor.",
+     "titulo": "Inspección en sitio de una parte esencial de la caldera y evaluación visual de uno de sus intercambiadores de calor.",
      "fecha": "2026-10-27",
      "observacion": "",
-     "desglose": "",
+     "desglose": "Inspección en sitio de una parte esencial de la caldera y evaluación visual de uno de sus intercambiadores de calor.",
      "area": "campo"
     },
     {
@@ -1590,7 +1590,7 @@ window.PPS_DATOS = {
      "titulo": "Conversión de archivo PDF a DXF a DWG.",
      "fecha": "2026-10-27",
      "observacion": "",
-     "desglose": "",
+     "desglose": "Conversión de archivo PDF a DXF a DWG.",
      "area": "turbina"
     },
     {
@@ -1600,8 +1600,433 @@ window.PPS_DATOS = {
      "titulo": "Organizar archivos de órdenes de trabajo.",
      "fecha": "2026-10-28",
      "observacion": "Llevar registro, interpretar y reportar fallas descritas en las órdenes de trabajo requiere conocimiento operativo y de ingeniería.",
-     "desglose": "",
+     "desglose": "Organizar archivos de órdenes de trabajo. Llevar registro, interpretar y reportar fallas descritas en las órdenes de trabajo requiere conocimiento operativo y de ingeniería.",
      "area": "docs"
+    },
+    {
+     "id": "S14-A06",
+     "semana": 14,
+     "n": 6,
+     "titulo": "Inspección al interno de la caldera. Extensa explicación en sitio sobre el funcionamiento y mantenimiento de una parte esencial de la caldera.",
+     "fecha": "2026-10-29",
+     "observacion": "",
+     "desglose": "Inspección al interno de la caldera. Extensa explicación en sitio sobre el funcionamiento y mantenimiento de una parte esencial de la caldera.",
+     "area": "formacion"
+    },
+    {
+     "id": "S14-A07",
+     "semana": 14,
+     "n": 7,
+     "titulo": "Investigación sobre sellos de vapor y eyector del condensador.",
+     "fecha": "2026-10-30",
+     "observacion": "",
+     "desglose": "Investigación sobre sellos de vapor y eyector del condensador. Inspección en sitio de la tubería al vacío, de vapor y condensado del sistema eyector.",
+     "area": "formacion"
+    }
+   ]
+  },
+  {
+   "semana": 15,
+   "inicio": "2026-11-02",
+   "fin": "2026-11-06",
+   "horasSemana": 44,
+   "horasAcumuladas": 660,
+   "actividades": [
+    {
+     "id": "S15-A01",
+     "semana": 15,
+     "n": 1,
+     "titulo": "Investigación bibliográfica y el sitio sobre el funcionamiento y propósito de un \"gland sealing\".",
+     "fecha": "2026-11-02",
+     "observacion": "",
+     "desglose": "Investigación bibliográfica y el sitio sobre el funcionamiento y propósito de un \"gland sealing\". El sello de vapor tiene dos propósitos: evitar que en la zona de alta presión de la turbina se escape vapor vivo y que en la parte de baja presión ingrese o se infiltre aire del exterior. Funciona inyectando vapor por un sello laberíntico.",
+     "area": "formacion"
+    },
+    {
+     "id": "S15-A02",
+     "semana": 15,
+     "n": 2,
+     "titulo": "Observar el cambio de grafito en rodamientos del eje del stocker.",
+     "fecha": "2026-11-02",
+     "observacion": "",
+     "desglose": "Observar el cambio de grafito en rodamientos del eje del stocker. Se detectó una deflexión en el eje del stocker y se examinó el estado de los rodamientos de grafito concluyendo e la necesidad de reemplazo de estos.",
+     "area": "sap"
+    },
+    {
+     "id": "S15-A03",
+     "semana": 15,
+     "n": 3,
+     "titulo": "Ver y documentar cambio de tablillas de la oruga del stocker.",
+     "fecha": "2026-11-03",
+     "observacion": "",
+     "desglose": "Ver y documentar cambio de tablillas de la oruga del stocker. La faena de determinar y retirar las tablillas del stocker requiere de pericia, paciencia, fuerza muscular, y operarios atentos en un entorno de alto riesgo para el que no está acostumbrado.",
+     "area": "campo"
+    },
+    {
+     "id": "S15-A04",
+     "semana": 15,
+     "n": 4,
+     "titulo": "Ver y documentar el enderezado de tablillas",
+     "fecha": "2026-11-03",
+     "observacion": "",
+     "desglose": "Ver y documentar el enderezado de tablillas. En una zona asignada de la planta está la prensa hidráulica para enderezar en frio las tablillas del stocker. El enderezado se realiza por especialista experimentado buscando, a buen ojo, una planitud suficiente para el buen funcionamiento de la oruga del stocker.",
+     "area": "campo"
+    },
+    {
+     "id": "S15-A05",
+     "semana": 15,
+     "n": 5,
+     "titulo": "Recorrer la checklist para la zona del stocker.",
+     "fecha": "2026-11-04",
+     "observacion": "",
+     "desglose": "Recorrer la checklist para la zona del stocker. Cuando se hacen reparaciones de gran alcance es necesario recorrer cada punto crítico de los equipos o componentes de la planta para asegurarse de que la tornillería esté ajustada, por ejemplo.",
+     "area": "campo"
+    },
+    {
+     "id": "S15-A06",
+     "semana": 15,
+     "n": 6,
+     "titulo": "Observar cambio de empaque del extractor de gases del tanque de aceite para lubricación y control de la turbina.",
+     "fecha": "2026-11-04",
+     "observacion": "El sello se genera al usar silicón RTV.",
+     "desglose": "Observar cambio de empaque del extractor de gases del tanque de aceite para lubricación y control de la turbina.",
+     "area": "campo"
+    },
+    {
+     "id": "S15-A07",
+     "semana": 15,
+     "n": 7,
+     "titulo": "Observar y documentar el relleno con soldadura de una válvula domo.",
+     "fecha": "2026-11-04",
+     "observacion": "",
+     "desglose": "Observar y documentar el relleno con soldadura de una válvula domo.",
+     "area": "campo"
+    },
+    {
+     "id": "S15-A08",
+     "semana": 15,
+     "n": 8,
+     "titulo": "Recorrido por la planta repasando los ciclos de fluidos principales.",
+     "fecha": "2026-11-05",
+     "observacion": "",
+     "desglose": "Recorrido por la planta repasando los ciclos de fluidos principales. No hay otra manera para memorizar los ciclos importantes de la planta que repetir y repetir los diagramas y las rutas de vapor, agua y otros fluidos. Nada mejor que ir al lugar y seguir las tuberías con la vista para memorizar las rutas.",
+     "area": "campo"
+    },
+    {
+     "id": "S15-A09",
+     "semana": 15,
+     "n": 9,
+     "titulo": "Inicia construcción de motor de cálculo para pérdidas de la caldera.",
+     "fecha": "2026-11-06",
+     "observacion": "",
+     "desglose": "Inicia construcción de motor de cálculo para pérdidas de la caldera. Son las primeras líneas de código en Python para el cálculo del desempeño de la caldera.",
+     "area": "campo"
+    },
+    {
+     "id": "S15-A10",
+     "semana": 15,
+     "n": 10,
+     "titulo": "Creación de repositorio GitHub, activación de servicios GCS, set de permisos a Git.",
+     "fecha": "2026-11-06",
+     "observacion": "Configuración de seguridad multicapa, código cerrado y cifrado para estrictas medidas de seguridad en credenciales del software.",
+     "desglose": "Creación de repositorio GitHub, activación de servicios GCS, set de permisos a Git. Pasos necesarios para el hosting del software. Medidas de seguridad han sido aplicadas desde las primeras líneas de código para proteger toda información vital de la planta. Eventualmente el software será sometido a certificación ISO/IEC 27001. El software es pasivo, para monitoreo del estado de la planta.",
+     "area": "campo"
+    }
+   ]
+  },
+  {
+   "semana": 16,
+   "inicio": "2026-11-09",
+   "fin": "2026-11-13",
+   "horasSemana": 44,
+   "horasAcumuladas": 704,
+   "actividades": [
+    {
+     "id": "S16-A01",
+     "semana": 16,
+     "n": 1,
+     "titulo": "Observar y aprender el comportamiento del carbón a través de las escotillas de la caldera.",
+     "fecha": "2026-11-09",
+     "observacion": "Se determina la acumulación excesiva por inspección visual.",
+     "desglose": "Observar y aprender el comportamiento del carbón a través de las escotillas de la caldera con el fin saber el criterio de acumulación excesiva sobre el stocker.",
+     "area": "formacion"
+    },
+    {
+     "id": "S16-A02",
+     "semana": 16,
+     "n": 2,
+     "titulo": "Investigación bibliográfica y en el sitio sobre la llama turbulenta.",
+     "fecha": "2026-11-09",
+     "observacion": "",
+     "desglose": "Investigación bibliográfica y en el sitio sobre la llama turbulenta. Conocer los efectos positivos y negativos de la forma de la llama dentro del hogar.",
+     "area": "formacion"
+    },
+    {
+     "id": "S16-A03",
+     "semana": 16,
+     "n": 3,
+     "titulo": "Investigación sobre estrategias de operación para la alimentación de vapor.",
+     "fecha": "2026-11-09",
+     "observacion": "Buscar formas de balance entre consumo, distribución del carbón en el hogar y los valores del vapor requeridos.",
+     "desglose": "Investigación sobre estrategias de operación para la alimentación de vapor.",
+     "area": "formacion"
+    },
+    {
+     "id": "S16-A04",
+     "semana": 16,
+     "n": 4,
+     "titulo": "Finalización de bitácoras de práctica.",
+     "fecha": "2026-11-10",
+     "observacion": "",
+     "desglose": "Finalización de bitácoras de práctica. Dado la cantidad y el tamaño de las actividades que he desarrollado he tomado un día para las bitácoras e informes.",
+     "area": "campo"
+    },
+    {
+     "id": "S16-A05",
+     "semana": 16,
+     "n": 5,
+     "titulo": "Inicio de construcción de instancia SQL en GCS.",
+     "fecha": "2026-11-10",
+     "observacion": "",
+     "desglose": "Inicio de construcción de instancia SQL en GCS. Preparación de entorno de desarrollo",
+     "area": "agni"
+    },
+    {
+     "id": "S16-A06",
+     "semana": 16,
+     "n": 6,
+     "titulo": "Observar reparación de la cadena del stocker.",
+     "fecha": "2026-11-11",
+     "observacion": "",
+     "desglose": "Observar reparación de la cadena del stocker.",
+     "area": "campo"
+    },
+    {
+     "id": "S16-A07",
+     "semana": 16,
+     "n": 7,
+     "titulo": "Finalización de informes mensuales de práctica.",
+     "fecha": "2026-11-12",
+     "observacion": "",
+     "desglose": "Finalización de informes mensuales de práctica.",
+     "area": "campo"
+    },
+    {
+     "id": "S16-A08",
+     "semana": 16,
+     "n": 8,
+     "titulo": "Ilustración para proyecto de base metálica para condensadoras de aire acondicionado.",
+     "fecha": "2026-11-13",
+     "observacion": "",
+     "desglose": "Ilustración para proyecto de base metálica para condensadoras de aire acondicionado.",
+     "area": "campo"
+    },
+    {
+     "id": "S16-A09",
+     "semana": 16,
+     "n": 9,
+     "titulo": "Observar y consultar en sitio sobre el funcionamiento de una celda de carga para el stocker.",
+     "fecha": "2026-11-13",
+     "observacion": "",
+     "desglose": "Observar y consultar en sitio sobre el funcionamiento de una celda de carga para el stocker.",
+     "area": "campo"
+    }
+   ]
+  },
+  {
+   "semana": 17,
+   "inicio": "2026-11-16",
+   "fin": "2026-11-20",
+   "horasSemana": 44,
+   "horasAcumuladas": 748,
+   "actividades": [
+    {
+     "id": "S17-A01",
+     "semana": 17,
+     "n": 1,
+     "titulo": "Observar el desmontaje y la reparación de una chumacera de un spreader.",
+     "fecha": "2026-11-16",
+     "observacion": "",
+     "desglose": "Observar el desmontaje y el reemplazo de una chumacera de un spreader. La falla reportada fue el aumento de la temperatura.",
+     "area": "campo"
+    },
+    {
+     "id": "S17-A02",
+     "semana": 17,
+     "n": 2,
+     "titulo": "Observar reparación de tubería para ceniza seca.",
+     "fecha": "2026-11-17",
+     "observacion": "",
+     "desglose": "Observar reparación de tubería para ceniza seca. Un codo ha sido desgastado por la abrasión de la ceniza.",
+     "area": "campo"
+    },
+    {
+     "id": "S17-A03",
+     "semana": 17,
+     "n": 3,
+     "titulo": "Continuar con la programación del software de cálculo de desempeño de la caldera.",
+     "fecha": "2026-11-17",
+     "observacion": "",
+     "desglose": "Continuar con la programación del software de cálculo de desempeño de la caldera. Ahora proceso a la configuración de declaración de plantas.",
+     "area": "agni"
+    },
+    {
+     "id": "S17-A04",
+     "semana": 17,
+     "n": 4,
+     "titulo": "Preparar y ordenar documentos, pruebas y evidencias para la visita oficial del coordinador de la carrera.",
+     "fecha": "2026-11-18",
+     "observacion": "",
+     "desglose": "Preparar y ordenar documentos, pruebas y evidencias para la visita oficial del coordinador de la carrera.",
+     "area": "campo"
+    },
+    {
+     "id": "S17-A05",
+     "semana": 17,
+     "n": 5,
+     "titulo": "Finalización de página web con las actividades realizadas en la practica profesional.",
+     "fecha": "2026-11-19",
+     "observacion": "",
+     "desglose": "Finalización de página web con las actividades realizadas en la practica profesional. Con el fin de dejar un recuerdo duradero, visible y de posible guía para otras generaciones de ingenieros he decidido publicar una página interactiva con todas las actividades de mi práctica profesional.",
+     "area": "campo"
+    },
+    {
+     "id": "S17-A06",
+     "semana": 17,
+     "n": 6,
+     "titulo": "Adecuación de plano AutoCAD para enviarlo al proveedor de la turbina de 1.5 MW",
+     "fecha": "2026-11-19",
+     "observacion": "",
+     "desglose": "Adecuación de plano AutoCAD para enviarlo al proveedor de la turbina de 1.5 MW. Luego de 5 iteraciones de diseño hemos llegado al que servirá para lograr un presupuesto realista del costo total de la inversión.",
+     "area": "turbina"
+    },
+    {
+     "id": "S17-A07",
+     "semana": 17,
+     "n": 7,
+     "titulo": "Visita del coordinador de la carrera al lugar de la práctica profesional.",
+     "fecha": "2026-11-20",
+     "observacion": "",
+     "desglose": "Visita del coordinador de la carrera al lugar de la práctica profesional.",
+     "area": "campo"
+    }
+   ]
+  },
+  {
+   "semana": 18,
+   "inicio": "2026-11-23",
+   "fin": "2026-11-27",
+   "horasSemana": 44,
+   "horasAcumuladas": 792,
+   "actividades": [
+    {
+     "id": "S18-A01",
+     "semana": 18,
+     "n": 1,
+     "titulo": "Recorrido por la planta observando el avance de los proyectos de mejora en distintos departamentos de la planta.",
+     "fecha": "2026-11-23",
+     "observacion": "Zona de molinos de carbón.",
+     "desglose": "Recorrido por la planta observando el avance de los proyectos de mejora en distintos departamentos de la planta. Zona de los molinos de carbón.",
+     "area": "campo"
+    },
+    {
+     "id": "S18-A02",
+     "semana": 18,
+     "n": 2,
+     "titulo": "Observar la construcción de techo del ESP.",
+     "fecha": "2026-11-23",
+     "observacion": "",
+     "desglose": "Observar la construcción de techo del ESP. Para evitar la oxidación del techo y los equipos sobre el ESP se instalará un techo de Aluzinc y estructura de canaleta.",
+     "area": "campo"
+    },
+    {
+     "id": "S18-A03",
+     "semana": 18,
+     "n": 3,
+     "titulo": "Observar la construcción de taller de soldadura.",
+     "fecha": "2026-11-23",
+     "observacion": "",
+     "desglose": "Observar la construcción de taller de soldadura. Para evitar la contaminación de la ceniza seca y poner un techo el taller de soldadura será recubierto.",
+     "area": "campo"
+    },
+    {
+     "id": "S18-A04",
+     "semana": 18,
+     "n": 4,
+     "titulo": "Recorrido por la planta observando el avance de los proyectos de mejora en distintos departamentos de la planta.",
+     "fecha": "2026-11-24",
+     "observacion": "Zona de los ID Fans",
+     "desglose": "Recorrido por la planta observando el avance de los proyectos de mejora en distintos departamentos de la planta. Zona de los ID Fans.",
+     "area": "campo"
+    },
+    {
+     "id": "S18-A05",
+     "semana": 18,
+     "n": 5,
+     "titulo": "Preparar estado actual del proyecto de inventario de rodamientos.",
+     "fecha": "2026-11-25",
+     "observacion": "",
+     "desglose": "Preparar estado actual del proyecto de inventario de rodamientos.",
+     "area": "sap"
+    },
+    {
+     "id": "S18-A06",
+     "semana": 18,
+     "n": 6,
+     "titulo": "Preparar estado actual del proyecto del software de cálculo de desempeño de la caldera.",
+     "fecha": "2026-11-26",
+     "observacion": "",
+     "desglose": "Preparar estado actual del proyecto del software de cálculo de desempeño de la caldera.",
+     "area": "agni"
+    }
+   ]
+  },
+  {
+   "semana": 19,
+   "inicio": "2026-11-30",
+   "fin": "2026-11-30",
+   "horasSemana": 8,
+   "horasAcumuladas": 800,
+   "actividades": [
+    {
+     "id": "S19-A01",
+     "semana": 19,
+     "n": 1,
+     "titulo": "Recibir carta documento de finalización de práctica.",
+     "fecha": "2026-11-30",
+     "observacion": "",
+     "desglose": "Recibir carta documento de finalización de práctica.",
+     "area": "campo"
+    },
+    {
+     "id": "S19-A02",
+     "semana": 19,
+     "n": 2,
+     "titulo": "Entrega del inventario de rodamientos en el estado actual.",
+     "fecha": "2026-11-30",
+     "observacion": "",
+     "desglose": "Entrega del inventario de rodamientos en el estado actual.",
+     "area": "sap"
+    },
+    {
+     "id": "S19-A03",
+     "semana": 19,
+     "n": 3,
+     "titulo": "Entrega del software de cálculo del desempeño de la caldera en el estado actual.",
+     "fecha": "2026-11-30",
+     "observacion": "",
+     "desglose": "Entrega del software de cálculo del desempeño de la caldera en el estado actual.",
+     "area": "agni"
+    },
+    {
+     "id": "S19-A04",
+     "semana": 19,
+     "n": 4,
+     "titulo": "Presentación de software para cálculo de tuberías de vapor por normativa ASME B31.1",
+     "fecha": "2026-11-30",
+     "observacion": "",
+     "desglose": "Presentación de software para cálculo de tuberías de vapor por normativa ASME B31.1",
+     "area": "agni"
     }
    ]
   }

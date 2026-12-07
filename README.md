@@ -80,6 +80,7 @@ Abra `index.html` con doble clic. Para ver fotos nuevas antes de subirlas, ejecu
 ```
 index.html                 página
 assets/css/estilos.css     estilos (colores en las variables de :root)
+assets/img/                escudo UNAH (SVG, Wikimedia Commons) y logo de Ingeniería Mecánica Industrial (ingenieria.unah.edu.hn)
 assets/js/app.js           Gantt, panel de detalle y visor de imágenes
 data/actividades.js        generado desde las bitácoras
 data/medios.js             generado desde media/ (lo regenera GitHub al publicar)
